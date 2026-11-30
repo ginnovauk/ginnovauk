@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ginnova Global
 
-<!--
-**ginnovauk/ginnovauk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ginnova Global is a London-based company providing green investment & management solutions.
 
-Here are some ideas to get you started:
+🌐 Website: https://ginnova.co.uk
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we do
+
+- Green investment solutions
+- Management solutions
+
+## Find us
+
+- Website: https://ginnova.co.uk
+- LinkedIn: https://www.linkedin.com/in/ginnova-global
+- Based in London, UK
